@@ -22,6 +22,13 @@ Get the installer (`.msi`) or portable (`.zip`) version from the [Releases page]
 
 ![Release download options showing the installer and portable builds](https://github.com/user-attachments/assets/d117e992-8d83-4df9-ad69-756d816b700c)
 
+## Clock formats
+
+In the clock format editor, use `{HH:mm:ss}` for 24-hour time with seconds or
+`{h:mm:ss tt}` for 12-hour time. DesktopClock updates once per second and rounds
+the displayed timestamp down to a whole second, so a millisecond field such as
+`{HH:mm:ss.fff}` displays `000`, not live milliseconds.
+
 ## 🧰 More Windows tools
 
 - [Network Monitor](https://github.com/danielchalmers/Network-Monitor): live ping, download, and upload speed in a small desktop widget.
